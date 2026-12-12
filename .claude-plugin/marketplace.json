@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mylastwill",
+  "owner": {
+    "name": "FlicLabs / MyLastWill.org",
+    "email": "hello@mylastwill.org",
+    "url": "https://mylastwill.org"
+  },
+  "metadata": {
+    "description": "Official MyLastWill Claude Code plugin marketplace: Free 501(c)(3) MCP for U.S. wills, codicils, IRS charity lookup, state signing & probate rules.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mylastwill",
+      "source": "./",
+      "description": "Zero-auth Streamable HTTP MCP server for MyLastWill.org (mylastwill v1.0.0, 15 live tools, operated by 501(c)(3) nonprofit Systemic Altruism Foundation): draft U.S. wills, codicils, and charitable bequest wording; look up IRS 501(c)(3) EINs; check 50-state will signing, intestacy, and probate thresholds; audit shadow-estate beneficiary conflicts; and model estate taxes and IRA charitable tax efficiency.",
+      "version": "1.0.0",
+      "author": {
+        "name": "MyLastWill",
+        "email": "hello@mylastwill.org",
+        "url": "https://mylastwill.org"
+      },
+      "homepage": "https://mylastwill.org/agents/",
+      "repository": "https://github.com/FlicLabs/mylastwill-mcp",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "estate-planning",
+        "wills",
+        "nonprofit",
+        "charity",
+        "probate",
+        "legal-tech",
+        "tax",
+        "streamable-http"
+      ]
+    }
+  ]
+}
