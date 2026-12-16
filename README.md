@@ -1,4 +1,6 @@
 # MyLastWill — Free Nonprofit U.S. Wills, Codicils & Estate Rules MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fliclabs-mylastwill-mcp-73cf5b7e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fliclabs-mylastwill-mcp-73cf5b7e)
+
 
 [![FlicLabs/mylastwill-mcp MCP server](https://glama.ai/mcp/servers/FlicLabs/mylastwill-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FlicLabs/mylastwill-mcp) [![skills.sh](https://img.shields.io/badge/skills.sh-mylastwill--mcp-111827)](https://skills.sh/fliclabs/mylastwill-mcp) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.FlicLabs%2Fmylastwill-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=mylastwill) [![Validate Manifests & Skills](https://github.com/FlicLabs/mylastwill-mcp/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/mylastwill-mcp/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
