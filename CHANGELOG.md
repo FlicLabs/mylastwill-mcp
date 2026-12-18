@@ -2,6 +2,12 @@
 
 All notable changes to `FlicLabs/mylastwill-mcp` are documented in this file.
 
+## [1.1.0] - 2026-12-18
+
+https://mylastwill.org/mcp has 15 tools including will drafting. For 12 information tools without drafting, use https://mylastwill.org/mcp/guide. Send one tool call per request. The request body limit is 64 KiB.
+
+Share only details you’re authorized to disclose. MyLastWill counts requests, errors and signs of automated scanning without saving your answers. For charity searches it can’t answer locally, MyLastWill sends the charity name or EIN and any state filter to ProPublica. Anyone with a builder link can see the state or giving choices in it. Calculator links omit balances and tax rates.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added
